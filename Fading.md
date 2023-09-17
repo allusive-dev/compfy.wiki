@@ -56,4 +56,5 @@ In the example you replace `foo` with the `WM_CLASS` which can be found using th
 Sometimes `xprop` will output multiple class names. If the first class name does not work, try the second one.
 
 
-### To Be Expanded
+
+## To Be Expanded
