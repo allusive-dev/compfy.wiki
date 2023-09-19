@@ -1,6 +1,6 @@
 # Welcome to the Docs!
 
-I didn't make picom nor have any contributions so far to the code however I have a lot of experience with using this banger of a compositor.
+I didn't make picom however I have a lot of experience with using this banger of a compositor.
 
 Even though this is the case I am going to try my best to explain fully how you can customize your new compositor with code snippets and realistic examples.
 
