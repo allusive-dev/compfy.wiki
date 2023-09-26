@@ -1,4 +1,4 @@
-## Fading
+## fading
 
 _By default this is set to `true` in the sample config_
 
@@ -11,7 +11,7 @@ With animations the only difference is how windows tend to snap in and out inste
 https://github.com/allusive-dev/picom-allusive/assets/99632976/e4e98a28-b42b-4590-887d-7c0ae6acd858
 
 
-## Fade-In-Step
+## fade-in-step
 
 _By default this is set to `0.03` in the sample config_
 
@@ -19,7 +19,7 @@ _Opacity change between steps while fading in. (0.01 - 1.0)_
 
 Currently unsure what this does but it is recommended to keep it at the default.
 
-## Fade-Out-Step
+## fade-out-step
 
 _By default this is set to `0.03` in the sample config_
 
@@ -27,7 +27,7 @@ _Opacity change between steps while fading out. (0.01 - 1.0)_
 
 Currently unsure what this does but it is recommended to keep it at the default.
 
-## Fade-Delta
+## fade-delta
 
 _By default this is set to `10` in the sample config)_
 
@@ -35,7 +35,7 @@ _The time between steps in fade step, in milliseconds. ( > 0)_
 
 Currently unsure what this does but it is recommended to keep it at the default.
 
-## Fade-Exclude
+## fade-exclude []
 
 _Empty by default_
 
@@ -54,7 +54,3 @@ In the example you replace `foo` with the `WM_CLASS` which can be found using th
 ![image](https://github.com/allusive-dev/picom-allusive/assets/99632976/e6bf20fe-5dbb-43e7-9ada-ba2a37f958fd)
 
 Sometimes `xprop` will output multiple class names. If the first class name does not work, try the second one.
-
-
-
-## To Be Expanded
