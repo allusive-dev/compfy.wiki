@@ -1,13 +1,13 @@
 The part of the wiki you have probably all come for.
 
-## Animations
+## animations
 
 _By default this option is set to `true`_(true/false)
 
 _Toggles whether animations should be used for windows_
 
 
-## Animation-Stiffness
+## animation-stiffness
 
 _By default this is set to `100`_
 
@@ -19,7 +19,7 @@ https://github.com/allusive-dev/picom-allusive/assets/99632976/0a7c6d8d-3ef7-433
 
 As you can see with a higher stiffness the windows go to the final animation position faster resulting in a snappier looking transition.
 
-## Animation-Window-Mass
+## animation-window-mass
 
 _By default this is set to `0.5`_
 
@@ -31,7 +31,7 @@ https://github.com/allusive-dev/picom-allusive/assets/99632976/f3ec7e98-9ced-4e7
 
 As you can see modifying the mass of windows makes them virtually heavier and therefore slower to animate.
 
-## Animation-Dampening
+## animation-dampening
 
 _By default this is set to `10`_
 
@@ -43,7 +43,7 @@ https://github.com/allusive-dev/picom-allusive/assets/99632976/fe193ff5-5644-408
 
 You can observe that the more windows are dampened, the slower/softer they come into and out of view.
 
-## Animation-Clamping
+## animation-clamping
 
 _By default this is set to `false`_ (true/false)
 
@@ -51,7 +51,7 @@ _Toggles window clamping_
 
 Not sure what this does at the moment and the comparison between true/false doesn't indicate any visual change.
 
-## Animation-For-Open-Window
+## animation-for-open-window
 
 _By default this is set to `zoom`_
 
@@ -66,7 +66,7 @@ Options:
 
 Feel free to play around with these options to see which animation you prefer.
 
-## Animation-For-Unmap-Window
+## animation-for-unmap-window
 
 _By default this is set to `zoom`_
 
@@ -83,7 +83,7 @@ Options:
 
 Feel free to play around with these options to see which animation you prefer.
 
-## Animation-For-Workspace-Switch-In/Out
+## animation-for-workspace-switch-in
 
 _By default this is set to `zoom`_
 
@@ -98,4 +98,17 @@ Options:
 
 Feel free to play around with these options to see which animation you prefer.
 
-## More soon...
+## animation-for-workspace-switch-out
+
+_By default this is set to `zoom`_
+
+Options:
+- `fly-in` _Windows will fly in/out from a random position on the edge of the screen_
+- `zoom` _Windows will zoom in/out from the center point of wherever they were going to appear_
+- `slide-up` _Windows will slide up from the bottom of screen_
+- `slide-down` _Windows will slide down from the top of the screen_
+- `slide-left` _Windows will slide in/out from the right of where they are opened_
+- `slide-right` _Windows will slide in/out from the left of where they are opened_
+- `auto` _Windows will not have an animation_
+
+Feel free to play around with these options to see which animation you prefer.
