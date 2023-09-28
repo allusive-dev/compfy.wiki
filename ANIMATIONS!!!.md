@@ -49,7 +49,9 @@ _By default this is set to `false`_ (true/false)
 
 _Toggles window clamping_
 
-Not sure what this does at the moment and the comparison between true/false doesn't indicate any visual change.
+Stop the animation from making the window exceed its set geometry. Shoutout to [@thecodsman](https://github.com/thecodsman) for finding this out.
+
+Basically if you are using a animation setting that would make the window extend larger than it would be after the animation has played then it will cut the animation off once the window reaches its natural size.
 
 ## animation-for-open-window
 
