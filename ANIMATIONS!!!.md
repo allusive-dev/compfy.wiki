@@ -112,3 +112,29 @@ Options:
 - `auto` _Windows will not have an animation_
 
 Feel free to play around with these options to see which animation you prefer.
+
+## animation-open-exclude
+
+_By default this rule-set is empty_
+
+Define windows that will not render any open animation.
+
+Example
+```
+animation-open-exclude [
+  "class_g = 'Alacritty'"
+];
+```
+
+## animation-unmap-exclude
+
+_By default this rule-set is empty_
+
+Define windows that will not render any closing animation.
+
+Example
+```
+animation-unmap-exclude [
+  "class_g = 'Alacritty'"
+];
+```
