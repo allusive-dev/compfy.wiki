@@ -1,9 +1,9 @@
 ### How can I disable the popup animations on Firefox?
 
 ```
-wintype:
+wintypes:
 {
-  popup_menu = { animation = "none"; animation-unmap = "none"; }
+  popup_menu = { animation = "none"; animation-unmap = "none"; };
 }
 ```
 
