@@ -1,18 +1,24 @@
 ### How can I disable the popup animations on Firefox?
 
-In `animation-open-exclude` and `animation-unmap-exclude` add the following line.
+```
+wintype:
+{
+  popup_menu = { animation = "none"; animation-unmap = "none"; }
+}
+```
+
+This disables all popup animations. If you just want to stop Firefox popup menu animations, use this.
 
 ```
 animation-open-exclude = [
-  "name = 'Firefox'"
+ "name    = 'Firefox'"
 ];
 
 animation-unmap-exclude = [
-  "name = 'Firefox'"
+ "name    = 'Firefox'"
 ];
 ```
 
-This disables the popup animations but still lets Firefox have its normal window opening and closing animations.
 
 ### `corners-rule` doesn't work if `corner-radius` is set to 0
 
