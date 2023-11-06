@@ -1,3 +1,11 @@
+### Why is <insert here> not working?!
+
+Before creating a issue please test the sample config with your desired setting to check whether another part of your configuration was the cause of the issue.
+
+If that does not fix the issue please check the wiki for the option you are trying to set to make sure the values are correct.
+
+After these steps you can proceed to make an Issue using the template.
+
 ### How can I disable the popup animations on Firefox?
 
 ```
