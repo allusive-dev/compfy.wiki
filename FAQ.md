@@ -1,4 +1,4 @@
-### Why is \<insert here>\ not working?!
+### Why is \<insert here> not working?!
 
 Before creating a issue please test the sample config with your desired setting to check whether another part of your configuration was the cause of the issue.
 
