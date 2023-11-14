@@ -12,6 +12,8 @@ After these steps you can proceed to make an Issue using the template.
 wintypes:
 {
   popup_menu = { animation = "none"; animation-unmap = "none"; };
+  utility = { animation = "none"; animation-unmap = "none"; };
+  tooltip = { animation = "none"; animation-unmap = "none"; };
 }
 ```
 
