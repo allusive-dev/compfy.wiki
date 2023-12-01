@@ -1,4 +1,4 @@
-# Welcome to the Docs!
+# Welcome!
 
 Documentation has been moved to [man/compfy.md](https://github.com/allusive-dev/compfy/blob/main/man/compfy.md).
 
