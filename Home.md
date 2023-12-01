@@ -1,9 +1,7 @@
 # Welcome to the Docs!
 
-Here you can find everything you need to get started with Compfy.
+Documentation has been moved to [man/compfy.md](https://github.com/allusive-dev/compfy/blob/main/man/compfy.md).
 
-If you are an old geezer who stills uses manpages you can also run `man compfy` to get the same documentation locally.
+You can also find the documentation on [Donument](https://donument.com/d/Allusive/compfy/-/documents/)
 
-I am going to try my best to explain fully how you can customize your new compositor with code snippets and realistic examples.
-
-With that said, Let us get started!
+If you want to access this documentation using `man` it is as simple as `man compfy`.
